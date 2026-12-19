@@ -1,0 +1,250 @@
+<resources>
+    <string name="app_name">محياي</string>
+    <string name="app_tagline">رفيقك القرآني اليومي</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_memorization">الحفظ</string>
+    <string name="nav_prayer">الصلاة والأذكار</string>
+    <string name="nav_muqrami">المقرمي</string>
+
+    <!-- Common -->
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_copy">نسخ الآية</string>
+    <string name="action_copied">تم نسخ الآية</string>
+    <string name="action_search">بحث</string>
+    <string name="action_clear_search">مسح البحث</string>
+    <string name="offline_cached">محفوظة للقراءة دون اتصال</string>
+    <string name="error_network_quran">تعذر تحميل السورة. تحقق من اتصال الإنترنت ثم أعد المحاولة.</string>
+    <string name="error_audio_playback">تعذر تشغيل التلاوة الصوتية. تحقق من الاتصال وحاول مجدداً.</string>
+
+    <!-- Home -->
+    <string name="home_greeting">السلام عليكم ورحمة الله</string>
+    <string name="home_daily_ayah_title">آية اليوم</string>
+    <string name="home_continue_reading">متابعة القراءة</string>
+    <string name="home_continue_subtitle">سورة %1$s — الآية %2$d</string>
+    <string name="home_open_quran">تصفح المصحف</string>
+    <string name="home_bookmarks_title">المحفوظات الأخيرة</string>
+    <string name="home_bookmarks_empty">لم تحفظ أي آية بعد. اضغط على أيقونة العلامة أثناء القراءة لحفظها.</string>
+    <string name="home_view_all">عرض الكل</string>
+    <string name="home_quick_surahs">سور مقترحة</string>
+
+    <!-- Quran -->
+    <string name="quran_title">القرآن الكريم</string>
+    <string name="quran_search_hint">ابحث باسم السورة أو رقمها…</string>
+    <string name="quran_tab_surahs">السور (١١٤)</string>
+    <string name="quran_tab_bookmarks">العلامات</string>
+    <string name="quran_revelation_meccan">مكية</string>
+    <string name="quran_revelation_medinan">مدنية</string>
+    <string name="quran_ayah_count">%1$d آية</string>
+    <string name="quran_no_search_results">لا توجد سورة مطابقة للبحث</string>
+    <string name="quran_no_bookmarks">لا توجد علامات مرجعية محفوظة بعد</string>
+    <string name="quran_bookmark_add">حفظ علامة</string>
+    <string name="quran_bookmark_remove">إزالة العلامة</string>
+    <string name="quran_bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</string>
+    <string name="quran_refresh">تحديث النص</string>
+    <string name="quran_font_smaller">تصغير الخط</string>
+    <string name="quran_font_larger">تكبير الخط</string>
+
+    <!-- Audio Player -->
+    <string name="audio_reciter_name">عبد الباسط عبد الصمد (مرتل)</string>
+    <string name="audio_play">تشغيل</string>
+    <string name="audio_pause">إيقاف مؤقت</string>
+    <string name="audio_stop">إيقاف</string>
+    <string name="audio_next">الآية التالية</string>
+    <string name="audio_previous">الآية السابقة</string>
+    <string name="audio_settings">إعدادات التلاوة</string>
+    <string name="audio_repeat_label">تكرار الآية</string>
+    <string name="audio_repeat_value">%1$d مرات</string>
+    <string name="audio_repeat_once">مرة واحدة</string>
+    <string name="audio_speed_label">سرعة التشغيل</string>
+    <string name="audio_auto_continue">المتابعة التلقائية للآية التالية</string>
+    <string name="audio_now_playing">الآية %1$d من %2$d</string>
+    <string name="audio_repeat_progress">تكرار %1$d/%2$d</string>
+    <string name="audio_buffering">جارٍ التحميل…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_theme_system">حسب النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_quran_font">حجم خط المصحف</string>
+    <string name="settings_font_preview">إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ</string>
+    <string name="settings_audio_defaults">إعدادات الصوت الافتراضية</string>
+    <string name="settings_about_title">حول التطبيق</string>
+    <string name="settings_about_body">تطبيق «محياي» رفيق قرآني وإسلامي مجاني بدون إعلانات، يتيح قراءة المصحف الشريف بالرسم العثماني مع تلاوة الشيخ عبد الباسط عبد الصمد.</string>
+
+    <!-- Placeholder Phases -->
+    <string name="phase_coming_badge">قريباً في المرحلة %1$d</string>
+    <string name="phase_memo_desc">إنشاء خطط الحفظ والمراجعة اليومية مع عداد الإنجاز، وتسميع الآيات بالصوت مع التقييم الفوري.</string>
+    <string name="phase_muqrami_desc">مكتبة مرئيات الشيخ المهندس محمد المقرمي رحمه الله، قوائم التشغيل، الروابط الرسمية والكتب.</string>
+
+    <!-- Phase 2: Prayer, Qibla, Adhkar, Mosque -->
+    <string name="p2_tab_prayer">المواقيت</string>
+    <string name="p2_tab_qibla">القبلة</string>
+    <string name="p2_tab_adhkar">الأذكار</string>
+    <string name="p2_tab_mosques">المساجد</string>
+    <string name="p2_next_prayer">الصلاة القادمة</string>
+    <string name="p2_remaining">المتبقي</string>
+    <string name="p2_use_gps">موقعي الحالي</string>
+    <string name="p2_search_city">ابحث عن مدينة</string>
+    <string name="p2_search_city_hint">مثال: الرياض، القاهرة، عمان، إسطنبول…</string>
+    <string name="p2_calc_method">طريقة الحساب</string>
+    <string name="p2_reminders_title">تنبيهات الصلاة</string>
+    <string name="p2_minutes_before">قبل بـ %1$d د</string>
+    <string name="p2_adhan_sound">نغمة أذان هادئة للتنبيه</string>
+    <string name="p2_exact_alarm_hint">فعّل إذن المنبهات الدقيقة من إعدادات النظام لتصلك التنبيهات في وقتها تماماً.</string>
+    <string name="p2_open_settings">فتح الإعدادات</string>
+    <string name="p2_location_needed">فعّل إذن الموقع أو ابحث عن مدينتك لعرض مواقيت الصلاة والقبلة والمساجد القريبة.</string>
+    <string name="p2_qibla_title">اتجاه القبلة</string>
+    <string name="p2_qibla_angle">زاوية القبلة من الشمال</string>
+    <string name="p2_qibla_aligned">أنت تتجه نحو القبلة بإذن الله</string>
+    <string name="p2_qibla_calibration">لتحسين الدقة، حرّك الهاتف في الهواء على شكل رقم 8 بعيداً عن المعادن والمغناطيس.</string>
+    <string name="p2_qibla_no_sensor">مستشعر البوصلة غير متاح على هذا الجهاز — يمكنك الاعتماد على زاوية القبلة بالدرجات أعلاه.</string>
+    <string name="p2_adhkar_morning">أذكار الصباح</string>
+    <string name="p2_adhkar_evening">أذكار المساء</string>
+    <string name="p2_adhkar_reset">إعادة التعيين</string>
+    <string name="p2_adhkar_verify_note">ملاحظة: يُنصح بمراجعة النصوص والتأكد منها دائماً بالرجوع إلى كتاب حصن المسلم.</string>
+    <string name="p2_adhkar_done">اكتمل</string>
+    <string name="p2_mosques_title">أقرب المساجد</string>
+    <string name="p2_mosques_directions">الاتجاهات</string>
+    <string name="p2_mosques_osm_attr">© مساهمو OpenStreetMap</string>
+    <string name="p2_mosques_radius">نطاق البحث: %1$s</string>
+    <string name="p2_mosques_empty">لم نجد مساجد قريبة في بيانات OpenStreetMap</string>
+    <string name="p2_mosques_error">تعذر تحميل المساجد القريبة من خوادم الخرائط. تحقق من الاتصال وحاول مجدداً.</string>
+    <string name="p2_mosques_nearest_label">أقرب مسجد</string>
+    <string name="p2_mosques_start_directions">ابدأ الاتجاهات</string>
+    <string name="p2_mosques_short_directions">اتجاهات</string>
+    <string name="p2_mosques_open_google_maps">افتح خرائط جوجل</string>
+    <string name="p2_mosques_others_title">مساجد أخرى قريبة</string>
+    <string name="p2_location_unavailable">تعذر تحديد موقعك. فعّل إذن الموقع للوصول إلى المواقيت الدقيقة والمساجد القريبة.</string>
+    <string name="p2_location_denied">لم يتم منح إذن الموقع. فعّله من الإعدادات لعرض المواقيت الدقيقة.</string>
+    <string name="p2_open_location_settings">فتح إعدادات الموقع</string>
+    <string name="p2_prayer_error">تعذر تحميل مواقيت الصلاة. تحقق من الاتصال وحاول مجدداً.</string>
+    <string name="p2_notif_channel_adhan">تنبيهات الصلاة — محياي (نغمة هادئة)</string>
+    <string name="p2_notif_channel_default">تنبيهات الصلاة — محياي (افتراضي)</string>
+
+    <!-- Phase 3: Memorization & Recitation Check -->
+    <string name="p3_tab_plan">خطتي</string>
+    <string name="p3_tab_recite">التسميع</string>
+    <string name="p3_new_plan">خطة حفظ جديدة</string>
+    <string name="p3_create_plan">إنشاء الخطة</string>
+    <string name="p3_delete_plan">حذف الخطة</string>
+    <string name="p3_streak_days">سلسلة الإنجاز: %1$s يوم</string>
+    <string name="p3_today_task">مهمة الحفظ اليوم</string>
+    <string name="p3_new_portion">حفظ جديد</string>
+    <string name="p3_review_portion">مراجعة</string>
+    <string name="p3_mode_days">عدد الأيام</string>
+    <string name="p3_mode_minutes">دقائق يومياً</string>
+    <string name="p3_start_ayah">من الآية</string>
+    <string name="p3_end_ayah">إلى الآية</string>
+    <string name="p3_recite_honest_note">ملاحظة: هذه الأداة مساعدة للحفظ فقط، ولا تغني عن المعلم لتصحيح التجويد والمخارج.</string>
+    <string name="p3_start">ابدأ</string>
+    <string name="p3_pause">إيقاف مؤقت</string>
+    <string name="p3_stop">إنهاء وتقييم</string>
+    <string name="p3_reset">إعادة</string>
+    <string name="p3_listening">جارٍ الاستماع لتلاوتك…</string>
+    <string name="p3_paused">متوقف مؤقتاً</string>
+    <string name="p3_listen_correct">استمع للآية الصحيحة</string>
+    <string name="p3_try_again">حاول مجدداً</string>
+    <string name="p3_words_to_review">كلمات تحتاج مراجعة</string>
+    <string name="p3_hide_text">إخفاء النص للتسميع</string>
+    <string name="p3_show_text">إظهار النص</string>
+    <string name="p3_error_mic_denied">تم رفض إذن الميكروفون. فعّل إذن التسجيل الصوتي لاستخدام التسميع.</string>
+    <string name="p3_error_unavailable">ميزة التعرّف على الصوت غير متاحة على هذا الجهاز.</string>
+    <string name="p3_error_no_speech">لم يتم التقاط كلام واضح. تحدّث بصوت أوضح وحاول مجدداً.</string>
+    <string name="p3_error_network">تعذر الاتصال بخدمة التعرّف على الصوت. تحقق من الإنترنت وحاول مجدداً.</string>
+    <string name="p3_edit_plan">تعديل الخطة</string>
+    <string name="p3_save_edit">حفظ التعديل</string>
+    <string name="p3_delete_confirm_title">هل تريد حذف الخطة؟</string>
+    <string name="p3_delete_confirm_msg">سيتم حذف الخطة الحالية وتقدمها ونتائج التسميع المرتبطة بها.</string>
+    <string name="p3_edit_keep_completed_note">سيُعاد حساب الجدول مع الاحتفاظ بالأيام المنجزة.</string>
+    <string name="p3_what_you_said">ما قلتَه</string>
+    <string name="p3_correct_text">النص الصحيح</string>
+    <string name="p3_accuracy_title">نسبة الصحة</string>
+    <string name="p3_listen_ayahs">استمع للآيات</string>
+    <string name="p3_save_result">حفظ النتيجة</string>
+    <string name="p3_result_saved">تم الحفظ ✓</string>
+    <string name="p3_listen_single_ayah">استمع لآية واحدة</string>
+    <string name="p3_repeat_range">تكرار النطاق</string>
+    <string name="p3_saved_results_title">سجل نتائج التسميع</string>
+
+    <!-- Adhan Import & Foreground Playback -->
+    <string name="adhan_import_title">استيراد صوت الأذان</string>
+    <string name="adhan_pick_recordings">اختيار من تسجيلاتي</string>
+    <string name="adhan_pick_other_file">اختيار ملف آخر</string>
+    <string name="adhan_record_new">تسجيل أذان جديد</string>
+    <string name="adhan_use_as_adhan">استخدم كأذان</string>
+    <string name="adhan_rerecord">إعادة التسجيل</string>
+    <string name="adhan_preview">تجربة</string>
+    <string name="adhan_delete">حذف</string>
+    <string name="adhan_assign_all">تعيين لكل الصلوات</string>
+    <string name="adhan_stop_notif_action">إيقاف الأذان</string>
+    <string name="adhan_channel_service">تشغيل الأذان (محياي)</string>
+    <string name="adhan_channel_silent">إشعار صلاة صامت (محياي)</string>
+    <string name="adhan_channel_vibrate">اهتزاز صلاة فقط (محياي)</string>
+    <string name="adhan_perm_audio_denied">تم رفض إذن الوصول إلى الملفات الصوتية. يمكنك فتح الإعدادات أو استخدام «اختيار ملف آخر» بدون إذن.</string>
+    <string name="adhan_perm_mic_denied">تم رفض إذن الميكروفون. فعّله من الإعدادات لتسجيل أذان جديد.</string>
+    <string name="adhan_error_unsupported">صيغة الملف غير مدعومة أو تعذر قراءة الملف الصوتي.</string>
+    <string name="adhan_error_storage_full">المساحة التخزينية غير كافية لحفظ ملف الأذان.</string>
+    <string name="adhan_error_record_failed">تعذر بدء التسجيل الصوتي. تحقق من الميكروفون وحاول مجدداً.</string>
+
+    <!-- Phase 4: Sheikh Al-Muqrami Library -->
+    <string name="muqrami_title">الشيخ محمد المقرمي</string>
+    <string name="muqrami_subtitle">الشيخ المهندس محمد عبد الله المقرمي رحمه الله</string>
+    <string name="muqrami_epithet">موقِظ القلوب • ١٩٥٧ – ٢٠٢٥ م</string>
+    <string name="muqrami_tab_videos">المرئيات والسلاسل</string>
+    <string name="muqrami_tab_books">الكتب والدروس</string>
+    <string name="muqrami_tab_bio">عن الشيخ والروابط</string>
+    <string name="muqrami_search_hint">ابحث في السلاسل أو ابحث في يوتيوب…</string>
+    <string name="muqrami_search_youtube">بحث في يوتيوب</string>
+    <string name="muqrami_open_channel">فتح القناة</string>
+    <string name="muqrami_open_playlists">قوائم التشغيل</string>
+    <string name="muqrami_watch_series">مشاهدة السلسلة</string>
+    <string name="muqrami_open_website">فتح الموقع الرسمي</string>
+    <string name="muqrami_official_channels">القنوات الرسمية على يوتيوب</string>
+    <string name="muqrami_series_section">أبرز السلاسل والموضوعات</string>
+    <string name="muqrami_favorites_filter">المفضلة فقط</string>
+    <string name="muqrami_all_filter">الكل</string>
+    <string name="muqrami_fav_add">حفظ في المفضلة</string>
+    <string name="muqrami_fav_remove">إزالة من المفضلة</string>
+    <string name="muqrami_copy_link">نسخ الرابط</string>
+    <string name="muqrami_link_copied">تم نسخ الرابط</string>
+    <string name="muqrami_share_link">مشاركة</string>
+    <string name="muqrami_open_link">فتح</string>
+    <string name="muqrami_open_error">تعذر فتح الرابط. تأكد من توفر متصفح أو تطبيق مناسب على جهازك.</string>
+    <string name="muqrami_api_note">تُفتح المرئيات والقوائم مباشرة عبر تطبيق يوتيوب أو المتصفح دون الحاجة إلى مفتاح API أو خادم خارجي.</string>
+    <string name="muqrami_books_header">مكتبة الكتب والدروس المكتوبة</string>
+    <string name="muqrami_books_note">يضم الموقع الرسمي للشيخ رحمه الله أرشيفاً متكاملاً للكتب والتفريغات النصية والدروس المرتبة والمقالات.</string>
+    <string name="muqrami_official_links_title">الروابط والمنصات الرسمية</string>
+    <string name="muqrami_bio_title">نبذة عن الشيخ رحمه الله</string>
+    <string name="muqrami_no_favorites">لم تضف أي عنصر إلى المفضلة بعد. اضغط على أيقونة النجمة لحفظ السلاسل والكتب التي ترغب في الرجوع إليها.</string>
+    <string name="muqrami_no_results">لا توجد نتائج مطابقة. يمكنك الضغط على «بحث في يوتيوب» أعلاه للبحث مباشرة في المرئيات.</string>
+    <string name="muqrami_prayer_note">رحمه الله رحمة واسعة وأسكنه فسيح جناته، وجعل علمه ودروسه صدقة جارية.</string>
+
+    <!-- Asma Al-Husna -->
+    <string name="asma_title">أسماء الله الحسنى</string>
+    <string name="asma_subtitle">التسعة والتسعون اسماً على ترتيب القائمة المشهورة</string>
+    <string name="asma_header_verse">﴿وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا﴾</string>
+    <string name="asma_header_ref">(الأعراف: 180)</string>
+    <string name="asma_search_hint">ابحث عن اسم…</string>
+    <string name="asma_view_list">عرض كقائمة</string>
+    <string name="asma_view_grid">عرض كشبكة</string>
+    <string name="asma_filter_all">الكل</string>
+    <string name="asma_filter_favorites">المفضلة</string>
+    <string name="asma_copy">نسخ</string>
+    <string name="asma_copied">تم نسخ الاسم</string>
+    <string name="asma_share">مشاركة</string>
+    <string name="asma_favorite">مفضلة</string>
+    <string name="asma_favorited">في المفضلة</string>
+    <string name="asma_previous">السابق</string>
+    <string name="asma_next">التالي</string>
+    <string name="asma_empty_favorites">لم تضف أي اسم إلى المفضلة بعد.</string>
+    <string name="asma_empty_search">لا توجد أسماء مطابقة للبحث.</string>
+    <string name="asma_footer_note">ترتيب الأسماء على القائمة المشهورة (رواية الترمذي)، وأسماء الله لا تنحصر في هذا العدد. أصل الحديث في الصحيحين.</string>
+</resources>
